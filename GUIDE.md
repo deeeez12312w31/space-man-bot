@@ -30,6 +30,12 @@ with the most room. **Use it only in Practice mode.**
 
 ## Part 2: One-time install
 
+**Easiest: no Python at all.** Download
+[SpaceManBot-windows.zip](https://github.com/qasimixz/space-man-bot/releases/latest/download/SpaceManBot-windows.zip),
+unzip it, install the Apple Devices app, and double-click **Start Space Man Bot.bat**
+(if Windows says "Windows protected your PC", click More info > Run anyway).
+It carries its own Python, so skip the rest of this part.
+
 **Easy way:** install Python 3.13 (tick "Add python.exe to PATH") and the
 Apple Devices app, then double-click **`install.bat`**. It does everything
 below for you, using the exact library versions in `requirements.txt`.

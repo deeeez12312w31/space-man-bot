@@ -3,8 +3,22 @@
 Mirrors your iPhone on the PC, watches the game, and taps ◀ / ▶ to move the
 astronaut to a safe column before the ceiling slams.
 
-## Run it
-Double-click `start.bat`.
+## Download (no Python needed)
+**[Download SpaceManBot-windows.zip](https://github.com/qasimixz/space-man-bot/releases/latest/download/SpaceManBot-windows.zip)** (about 150 MB). It has its own Python and libraries inside, so there is nothing else to install except Apple's driver.
+
+1. Install **Apple Devices** from the Microsoft Store (the iPhone USB driver).
+2. Unzip the download (right-click > Extract All). Don't run it from inside the zip.
+3. Double-click **Start Space Man Bot.bat**. If Windows says "Windows protected your PC", click **More info > Run anyway**.
+4. The first time, it shows your **Machine ID**. Send it to whoever gave you the bot to get an `SM1-...` key and paste it in.
+5. Do the phone setup below, open Space Man, press **Connect iPhone** (approve the Windows admin prompt), then **Begin**.
+
+If Developer Mode is missing on the phone, run this once from the unzipped folder:
+`python\python.exe -m pymobiledevice3 amfi reveal-developer-mode`
+
+The zip is built with `tools\build_portable.ps1`.
+
+## Run it (from source)
+Double-click `start.bat` after running `install.bat` once.
 
 ## First-time phone setup
 1. Install **Apple Devices** (Microsoft Store) or iTunes so Windows has the iPhone USB driver.
